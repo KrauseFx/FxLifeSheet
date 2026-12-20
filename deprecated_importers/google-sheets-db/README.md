@@ -47,5 +47,3 @@ pg_dump -Fc --no-acl --no-owner -h localhost -U felixkrause fxlifesheet > mydb.d
 ```
 pg_restore --verbose --clean --no-acl --no-owner -h localhost -U felixkrause -d fxlifesheet latest.dump
 ```
-
-postgresql://felixkrause@localhost/instapipe
